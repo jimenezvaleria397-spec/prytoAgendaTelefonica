@@ -42,3 +42,4 @@ public class OperadoraTelefonica {
         return "Codigo: " + codigo + " Nombre: " + nombre;
     }
 }
+//pa subir 
